@@ -1,0 +1,14 @@
+# Copy this file to ~/.codex/config.toml before first Codex run.
+# TODO: Adjust model/approval defaults to match the project's needs before running the
+# bootstrap script.
+model = "gpt-5-codex"
+model_reasoning_effort = "medium"
+approval_policy = "auto"
+telemetry = true
+
+# TODO: Remove or replace the sample MCP server if not required by the project.
+[mcp_servers.context7]
+command = "npx"
+args = ["-y", "@upstash/context7-mcp"]
+startup_timeout_ms = 30000
+# env values should be exported before launch rather than committed to disk.

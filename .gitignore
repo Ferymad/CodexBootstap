@@ -1,0 +1,35 @@
+# Codex template ignores
+/.codex/*.toml
+/.codex/*.json
+/.codex/prompts/*.md
+!/.codex/config.template.toml
+!/.codex/prompts/
+scripts/bootstrap-codex.sh.lastrun
+
+# General
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
+
+# Node/JS (common for Codex projects)
+node_modules/
+coverage/
+dist/
+*.tsbuildinfo
+
+# Python (common for Codex projects)
+__pycache__/
+*.pyc
+.venv/
+
+# Editors
+.idea/
+.vscode/
+*.code-workspace
+.cursor/
+
+# Misc
+*.swp
+*.swo
