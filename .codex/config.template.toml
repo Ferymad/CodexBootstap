@@ -3,12 +3,12 @@
 # bootstrap script.
 model = "gpt-5-codex"
 model_reasoning_effort = "medium"
-approval_policy = "auto"
+approval_policy = "on-request"
 telemetry = true
 
-# TODO: Remove or replace the sample MCP server if not required by the project.
+# Context7 MCP server vendored under ./.codex/mcp/context7.
 [mcp_servers.context7]
-command = "npx"
-args = ["-y", "@upstash/context7-mcp"]
-startup_timeout_ms = 30000
-# env values should be exported before launch rather than committed to disk.
+command = "./.codex/mcp/context7/node_modules/.bin/context7-mcp"
+args = []
+startup_timeout_ms = 45000
+env = { CONTEXT7_API_KEY = "<set-via-env-or-bootstrap>" }

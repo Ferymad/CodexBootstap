@@ -48,6 +48,14 @@ startup_timeout_ms = 30000
 Codex enables MCP by defining `mcp_servers` in `~/.codex/config.toml`. \[official] ([GitHub][4])
 Notes and version gaps: stdio is the supported transport today; SSE/remote MCPs are requested and may fail in some versions. \[repo issue] ([GitHub][6])
 
+### Repo-vendored Context7 MCP
+
+This starter repo vendors the Context7 MCP server under `./.codex/mcp/context7`, avoiding a
+global install. The config template points the server command at the local binary and expects you
+to export `CONTEXT7_API_KEY` (or edit the template) before launching Codex. Run
+`npm install @upstash/context7-mcp` inside that folder when you need upstream updates; keep real
+API keys out of version control.
+
 ### Version quirks: `config.toml` vs `config.json`
 
 * Default docs point to `~/.codex/config.toml`. \[official] ([GitHub][4])

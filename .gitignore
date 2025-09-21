@@ -4,6 +4,10 @@
 /.codex/prompts/*.md
 !/.codex/config.template.toml
 !/.codex/prompts/
+/.codex/mcp/**/.env
+/.codex/mcp/**/.env.local
+/.codex/mcp/**/.envrc
+!/.codex/mcp/**/.env.example
 scripts/bootstrap-codex.sh.lastrun
 
 # General
@@ -11,6 +15,7 @@ scripts/bootstrap-codex.sh.lastrun
 Thumbs.db
 .env
 .env.*
+!.codex/mcp/context7/.env.example
 *.log
 
 # Node/JS (common for Codex projects)
